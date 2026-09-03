@@ -5,6 +5,8 @@ I write stuff for fun. Check out [my repositories] and [gists]!
 
 [![](https://raw.githubusercontent.com/thegamecracks/thegamecracks/main/images/popcorn.png)](https://youtu.be/BXPqkGGPLCI?t=2)
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G2G81JH7Z8)
+
 <!--
 **thegamecracks/thegamecracks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
