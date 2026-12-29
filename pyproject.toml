@@ -21,6 +21,7 @@ respect-gitignore = true
 
 [tool.rumdl.per-file-ignores]
 "CHANGELOG.md" = ["MD013"]
+"README.md" = ["MD041"]
 
 [tool.rumdl.MD013]
 code-blocks = false
