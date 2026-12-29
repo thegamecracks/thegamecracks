@@ -1,9 +1,8 @@
-I write stuff for fun. Check out [my repositories] and [gists]!
+I write stuff for fun. Check out
+[my repositories](https://github.com/thegamecracks?tab=repositories&q=&type=source)
+and [gists](https://gist.github.com/thegamecracks)!
 
-[my repositories]: https://github.com/thegamecracks?tab=repositories&q=&type=source
-[gists]: https://gist.github.com/thegamecracks
-
-[![](https://raw.githubusercontent.com/thegamecracks/thegamecracks/main/images/popcorn.png)](https://youtu.be/BXPqkGGPLCI?t=2)
+[![Potsu pukoun](https://raw.githubusercontent.com/thegamecracks/thegamecracks/main/images/popcorn.png)](https://youtu.be/BXPqkGGPLCI?t=2)
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G2G81JH7Z8)
 
