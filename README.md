@@ -12,7 +12,8 @@ backed by Cloudflare-hosted
 switching to the [OpenRouter](https://openrouter.ai/) gateway on 2026-12-20.
 (much cheaper!)
 
-If you want to know which repos I've used agents for, check the topics for my
+If you want to know which repos I've used agents for, check each repo's topics
+for
 [`ai-generated`](https://github.com/search?q=owner%3Athegamecracks+topic%3Aai-generated&type=repositories),
 [`ai-assisted`](https://github.com/search?q=owner%3Athegamecracks+topic%3Aai-assisted&type=repositories),
 and
